@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+
+sqlalchemy
+psycopg[binary]
+alembic
+
+pydantic-settings
+python-multipart
+
+# Authentication and Security
+PyJWT[crypto]
+pwdlib[argon2]
+
+pytest
+httpx
