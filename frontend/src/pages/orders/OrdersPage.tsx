@@ -15,7 +15,6 @@ import {
   Clock3,
   CheckCircle2,
   AlertCircle,
-  ArrowUpRight,
   CalendarDays,
 } from "lucide-react";
 
