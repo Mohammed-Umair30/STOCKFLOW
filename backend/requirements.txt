@@ -15,3 +15,4 @@ pwdlib[argon2]
 
 pytest
 httpx
+email-validator
