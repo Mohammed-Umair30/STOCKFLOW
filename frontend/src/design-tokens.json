@@ -1,0 +1,64 @@
+{
+  "name": "STOCKFLOW Stitch Compact Ledger System",
+  "spacingUnitPx": 4,
+  "typography": {
+    "english": "IBM Plex Sans",
+    "bodyPx": 13,
+    "minimumPx": 12,
+    "figures": "tabular-nums"
+  },
+  "layout": {
+    "sidebarWidthPx": 218,
+    "collapsedSidebarWidthPx": 64,
+    "topbarMainRowHeightPx": 54,
+    "moduleNavigationHeightPx": 0,
+    "pageGutter": "clamp(14px, 1.35vw, 22px)",
+    "contentMaxWidthPx": 1680,
+    "formContentMaxWidthPx": 1120,
+    "tableRowTargetHeightPx": 33,
+    "defaultListPageSize": 10,
+    "compactToolbarHeightPx": 38,
+    "pageContentTopPaddingPx": 10
+  },
+  "radii": {
+    "smallPx": 5,
+    "mediumPx": 7,
+    "largePx": 9
+  },
+  "themes": {
+    "light": {
+      "background": "#f9f6f0",
+      "surface": "#ffffff",
+      "surfaceRaised": "#f2ece1",
+      "text": "#171512",
+      "muted": "#6c6459",
+      "accent": "#14452f",
+      "accentSoft": "#e2efe8",
+      "border": "#ddd4c4",
+      "success": "#166534",
+      "warning": "#9a5b13",
+      "danger": "#9f1239"
+    },
+    "dark": {
+      "background": "#141210",
+      "surface": "#1b1815",
+      "surfaceRaised": "#231f1b",
+      "text": "#ede6db",
+      "muted": "#b8aea0",
+      "accent": "#8cd3b0",
+      "accentSoft": "#14452f",
+      "border": "#363028",
+      "success": "#86d5a5",
+      "warning": "#dfb883",
+      "danger": "#fda4af"
+    }
+  },
+  "directionSupport": [
+    "ltr"
+  ],
+  "density": {
+    "listingPages": "Compact desktop-first layout; summary and filters share a single toolbar where practical.",
+    "productCatalogue": "10 records per page; compact rows designed to keep the first page visible on a standard desktop viewport.",
+    "tables": "33px target product row height; 12px body figures; 10px column headings."
+  }
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workspace &amp; Inventory Settings — Threadline Atelier Ops</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A5B13',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14452F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2EFE8',
+        'light-on-primary-container': '#0D3020',
+        'light-secondary': '#7D5A2B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EBDC',
+        'light-on-secondary-container': '#4D3413',
+        'light-tertiary': '#6E2235',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F8E5EA',
+        'light-on-tertiary-container': '#4B1221',
+        'light-error': '#9F1239',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFE4E6',
+        'light-on-error-container': '#881337',
+        'light-background': '#F9F6F0',
+        'light-on-background': '#171512',
+        'light-surface': '#F9F6F0',
+        'light-surface-dim': '#E4DDD0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2ECE1',
+        'light-surface-container': '#EAE3D7',
+        'light-surface-container-high': '#E2D9CB',
+        'light-surface-container-highest': '#D9CFC0',
+        'light-on-surface': '#171512',
+        'light-surface-variant': '#EDE6D8',
+        'light-on-surface-variant': '#5E564B',
+        'light-outline': '#797064',
+        'light-outline-variant': '#DDD4C4',
+        'light-inverse-surface': '#23201C',
+        'light-inverse-on-surface': '#F5EFE6',
+        'light-inverse-primary': '#8CD3B0',
+        'dark-primary': '#8CD3B0',
+        'dark-on-primary': '#092619',
+        'dark-primary-container': '#14452F',
+        'dark-on-primary-container': '#D2EFE0',
+        'dark-secondary': '#DFB883',
+        'dark-on-secondary': '#3A260C',
+        'dark-secondary-container': '#5C401C',
+        'dark-on-secondary-container': '#F8EBD8',
+        'dark-tertiary': '#F2B6C4',
+        'dark-on-tertiary': '#45101E',
+        'dark-tertiary-container': '#6E2235',
+        'dark-on-tertiary-container': '#FCE8ED',
+        'dark-error': '#FDA4AF',
+        'dark-on-error': '#4C0519',
+        'dark-error-container': '#881337',
+        'dark-on-error-container': '#FFE4E6',
+        'dark-background': '#141210',
+        'dark-on-background': '#EDE6DB',
+        'dark-surface': '#141210',
+        'dark-surface-dim': '#100E0C',
+        'dark-surface-bright': '#2A2622',
+        'dark-surface-container-lowest': '#0D0C0A',
+        'dark-surface-container-low': '#1B1815',
+        'dark-surface-container': '#231F1B',
+        'dark-surface-container-high': '#2D2823',
+        'dark-surface-container-highest': '#38322C',
+        'dark-on-surface': '#EDE6DB',
+        'dark-surface-variant': '#332E27',
+        'dark-on-surface-variant': '#B8AEA0',
+        'dark-outline': '#8C8274',
+        'dark-outline-variant': '#363028',
+        'dark-inverse-surface': '#EDE6DB',
+        'dark-inverse-on-surface': '#1B1815',
+        'dark-inverse-primary': '#14452F',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '16px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '160ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <aside class="w-[188px] shrink-0 bg-light-surface-container-low border-r border-light-outline-variant flex flex-col justify-between select-none">
+      <div>
+        <div class="h-11 px-3 border-b border-light-outline-variant flex items-center gap-2">
+          <svg class="w-4 h-4 text-light-primary shrink-0" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="13" height="13" stroke="currentColor" stroke-width="1.25"></rect>
+            <line x1="1.5" y1="6" x2="14.5" y2="6" stroke="#7D5A2B" stroke-width="1.25"></line>
+            <line x1="6" y1="6" x2="6" y2="14.5" stroke="currentColor" stroke-width="1.25"></line>
+          </svg>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface leading-none">Threadline</span>
+        </div>
+        <nav aria-label="Primary modules" class="px-2 py-2.5 space-y-3">
+          <div>
+            <div class="px-2 pb-1"><span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-secondary">Operations</span></div>
+            <div class="space-y-0.5">
+              <a href="../dashboard/Dashboard.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">dashboard</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Dashboard</span></a>
+              <a href="../orders/Orders.html" class="flex items-center justify-between px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">receipt_long</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Orders</span></span><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">18</span></a>
+              <a href="../purchase-orders/PurchaseOrders.html" class="flex items-center justify-between px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_shipping</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Purchases</span></span><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary tabular-nums">4</span></a>
+            </div>
+          </div>
+          <div>
+            <div class="px-2 pb-1"><span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-secondary">Catalog &amp; Stock</span></div>
+            <div class="space-y-0.5">
+              <a href="../products/Products.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">inventory_2</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Products</span></a>
+              <a href="../stock-levels/StockLevels.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">swap_horiz</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Stock Movements</span></a>
+              <a href="../suppliers/Suppliers.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">factory</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Suppliers</span></a>
+            </div>
+          </div>
+          <div>
+            <div class="px-2 pb-1"><span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-secondary">Relations</span></div>
+            <div class="space-y-0.5">
+              <a href="../customers/Customers.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">groups</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Customers</span></a>
+              <a href="../reports/ReportsAnalytics.html" class="flex items-center gap-2 px-2 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">analytics</span><span data-design-text-token="body-sm" class="font-body text-body-sm">Reports</span></a>
+              <a href="../settings/Settings.html" aria-current="page" class="flex items-center gap-2 px-2 py-1.5 rounded-sm bg-light-surface-container-lowest border-l-2 border-light-primary text-light-primary"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">tune</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Settings</span></a>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div class="px-3 py-2.5 border-t border-light-outline-variant bg-light-surface-container/50">
+        <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-success shrink-0" aria-hidden="true"></span><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">Admin Role</span></div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">v4.2 Atelier</p>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="sticky top-0 z-20 h-11 bg-light-surface-container-lowest border-b border-light-outline-variant px-4 flex items-center justify-between gap-3">
+        <div class="flex items-baseline gap-2.5">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Workspace &amp; Inventory Settings</h1>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Warehouses, Valuation Rules &amp; Alert Thresholds</span>
+        </div>
+        <button type="button" class="h-7 px-3 inline-flex items-center gap-1 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-on-primary-container cursor-pointer">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Save Changes</span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-3 grid grid-cols-12 gap-2.5">
+        <section class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-3 space-y-2.5">
+          <div class="pb-2 border-b border-light-outline-variant">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Inventory Valuation &amp; Reorder Policy</h2>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label for="valMethod" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant block mb-1">Costing Method</label>
+              <select id="valMethod" class="w-full h-7 py-0 px-2 text-body-sm bg-light-surface border border-light-outline-variant rounded-sm">
+                <option>FIFO (First-In, First-Out)</option>
+                <option>Weighted Average Cost</option>
+              </select>
+            </div>
+            <div>
+              <label for="baseCurrency" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant block mb-1">Base Currency</label>
+              <select id="baseCurrency" class="w-full h-7 py-0 px-2 text-body-sm bg-light-surface border border-light-outline-variant rounded-sm">
+                <option>USD ($)</option>
+                <option>EUR (€)</option>
+                <option>GBP (£)</option>
+              </select>
+            </div>
+            <div>
+              <label for="safetyDays" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant block mb-1">Safety Stock Cover (Days)</label>
+              <input id="safetyDays" type="number" value="14" class="w-full h-7 px-2 text-mono-sm font-mono bg-light-surface border border-light-outline-variant rounded-sm">
+            </div>
+            <div>
+              <label for="taxRate" data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant block mb-1">Default Import Duty (%)</label>
+              <input id="taxRate" type="text" value="6.5%" class="w-full h-7 px-2 text-mono-sm font-mono bg-light-surface border border-light-outline-variant rounded-sm">
+            </div>
+          </div>
+        </section>
+
+        <section class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-3 space-y-2">
+          <div class="pb-2 border-b border-light-outline-variant flex items-center justify-between">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Active Warehouses</h2>
+            <button type="button" class="text-light-primary hover:underline cursor-pointer"><span data-design-text-token="label-lg" class="font-body text-label-lg">+ Add Hub</span></button>
+          </div>
+          <div class="divide-y divide-light-outline-variant">
+            <div class="py-1.5 flex items-center justify-between">
+              <div><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">WH-PDX-01</span> <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface ml-2">Portland Flagship Hub</span></div>
+              <span class="px-1.5 py-0.5 rounded-sm bg-success-container text-on-success-container"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Primary</span></span>
+            </div>
+            <div class="py-1.5 flex items-center justify-between">
+              <div><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">WH-NYC-02</span> <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface ml-2">Brooklyn East Fulfillment</span></div>
+              <span class="px-1.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Active</span></span>
+            </div>
+            <div class="py-1.5 flex items-center justify-between">
+              <div><span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">WH-LDN-01</span> <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface ml-2">London EU/UK Bonded</span></div>
+              <span class="px-1.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface"><span data-design-text-token="mono-sm" class="font-mono text-mono-sm">Active</span></span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>
