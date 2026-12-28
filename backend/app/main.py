@@ -26,21 +26,20 @@ app = FastAPI(
 
 
 # CORS Configuration
-ALLOWED_ORIGINS = [
-    # Local development
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-
-    # Vercel Production
-    "https://stockflow-h1xb.vercel.app",
-
-    # Vercel Preview Deployment
-    "https://stockflow-h1xb-git-main-mohammed-umair30.vercel.app",
-]
-
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=ALLOWED_ORIGINS,
+
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://stockflow-h1xb.vercel.app",
+    ],
+
+    # Automatically allow this project's Vercel Preview deployments
+    allow_origin_regex=(
+        r"^https://stockflow-h1xb-[a-z0-9-]+-mohammed-umair30\.vercel\.app$"
+    ),
+
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
