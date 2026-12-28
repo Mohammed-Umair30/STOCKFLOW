@@ -21,7 +21,7 @@ app = FastAPI(
     description="Production-style Inventory Management System API",
     version="1.0.0",
     debug=settings.DEBUG,
-    lifespan=lifespan
+    lifespan=lifespan,
 )
 
 
@@ -32,10 +32,15 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+
+        # Production Vercel frontend
+        "https://stockflow-h1xb-biij8ogom-mohammed-umair30.vercel.app",
+
+        # Main Vercel domain
         "https://stockflow-h1xb.vercel.app",
     ],
 
-    # Automatically allow this project's Vercel Preview deployments
+    # Allow matching Vercel preview deployments
     allow_origin_regex=(
         r"^https://stockflow-h1xb-[a-z0-9-]+-mohammed-umair30\.vercel\.app$"
     ),
@@ -49,7 +54,7 @@ app.add_middleware(
 # API Routes
 app.include_router(
     api_router,
-    prefix="/api/v1"
+    prefix="/api/v1",
 )
 
 
@@ -58,5 +63,5 @@ app.include_router(
 def root():
     return {
         "message": "Welcome to Inventory Management System",
-        "status": "running"
+        "status": "running",
     }
